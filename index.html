@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e1e1e">
+  <meta name="description" content="The Bug (e) Bulb is an environmental companion for individuals studying or monitoring insects.">
+  <title>Bug (e) Bulb — Environmental Companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="top">
+    <div class="hero__light">
+      <div class="hero__meta"><span>Bug (e) Bulb</span><span>Environmental companion</span><span>2026</span></div>
+      <div class="hero__art">
+        <div class="wordmark wordmark--bug" aria-label="BUG">BUG</div>
+        <div class="emark" aria-hidden="true"><span>e</span></div>
+        <img class="hero-bulb" src="assets/hero-bulb.png" alt="White flower-like bulb with a green base">
+      </div>
+    </div>
+    <div class="hero__dark">
+      <div class="wordmark wordmark--bulb" aria-label="BULB">BULB</div>
+      <nav class="cta" aria-label="Main navigation">
+        <a class="btn btn--github" href="https://github.com/" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.68-3.75-1.32-3.75-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.02.75 2.06V22c0 .29.2.64.77.53A11.1 11.1 0 0 0 12 .9Z"/></svg>View on GitHub</a>
+        <a class="btn btn--primary" href="#mechanism">How it works ↓</a>
+        <a class="btn btn--ghost" href="#process">How it was made ↓</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="s intro" id="about">
+      <div class="s__head"><span class="s__idx">01</span><span class="s__lbl">About</span></div>
+      <h2>what is this?</h2>
+      <div class="s__body"><p>The Bug (e) Bulb is an environmental companion for individuals studying or monitoring insects. By sensing temperature inside insect enclosures, it translates invisible environmental changes into light and movement through a translucent, flower-like form which encourages and monitors movement from the leaf bugs.</p></div>
+    </section>
+
+    <section class="s audience" id="audience">
+      <div class="s__head"><span class="s__idx">02</span><span class="s__lbl">Audience</span></div>
+      <h2>who is this for?</h2>
+      <div class="s__body"><p>A researcher studying leaf bugs at a remote field station. They care for multiple insect enclosures and need to monitor temperature and humidity while observing the insects' natural nighttime behavior.</p></div>
+    </section>
+
+    <section class="s mechanism" id="mechanism">
+      <div class="s__head"><span class="s__idx">03</span><span class="s__lbl">Mechanism</span></div>
+      <h2>how does it work?</h2>
+      <div class="steps">
+        <article class="step"><span class="step__n">01</span><h3>Sense</h3><p>A temperature sensor sits inside the insect enclosure and reads the environment continuously.</p></article>
+        <article class="step"><span class="step__n">02</span><h3>Spaceship Interface LEDs</h3><p>An Arduino turns each reading into a change in light, so invisible shifts become visible.</p></article>
+        <article class="step"><span class="step__n">03</span><h3>Humidity &amp; Temperature</h3><p>The flower-like bulb glows and moves, encouraging and monitoring movement from the leaf bugs.</p></article>
+      </div>
+      <div class="figs">
+        <figure class="fig"><div class="plate"><img src="assets/arduino-leds.png" alt="Arduino connected to LEDs on a breadboard"></div><figcaption>Fig. 1 — Arduino + LEDs</figcaption></figure>
+        <figure class="fig"><div class="plate"><img src="assets/arduino-sensor.png" alt="Arduino connected to a temperature sensor"></div><figcaption>Fig. 2 — Arduino + temperature sensor</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="s process" id="process">
+      <div class="s__head"><span class="s__idx">04</span><span class="s__lbl">Process</span></div>
+      <h2>how it was created</h2>
+      <aside class="proc-aside"><img src="assets/flower-form.png" alt="Flower-like bulb form and green base with internal mechanism"></aside>
+      <div class="proc">
+        <div class="proc__col"><span class="tag">Materials</span><p>Arduino UNO<br>Temperature sensor (TMP36)<br>RGB LEDs<br>Servo motor<br>Breadboard + jumper wires<br>3D printer<br>Translucent PLA filament<br>Green PLA filament<br>White PLA filament</p></div>
+        <div class="proc__col"><span class="tag">Build</span><p>The circuit was prototyped on a breadboard with an Arduino, a temperature sensor and LEDs, then housed in a translucent, flowerpot-like form.</p></div>
+        <div class="sw">
+          <div class="software"><span class="tag">Software</span><p>Fusion 360<br>Sketches and 3D model of the flower-like form.</p></div>
+          <div class="sw__figs">
+            <figure class="fig"><div class="render render--base"><img src="assets/fusion-base.png" alt="Fusion 360 base model"></div><figcaption>Fig. 3 — Fusion 360 base model</figcaption></figure>
+            <figure class="fig"><div class="render render--cross"><img src="assets/fusion-cross.png" alt="Fusion 360 cross-section"></div><figcaption>Fig. 4 — Fusion 360 cross-section</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__name">Bug (e) Bulb</div>
+    <p class="foot__desc">Environmental companion for insect enclosures</p>
+    <a class="foot__top" href="#top">Back to top ↑</a>
+    <span class="foot__year">2026</span>
+  </footer>
+</body>
+</html>
