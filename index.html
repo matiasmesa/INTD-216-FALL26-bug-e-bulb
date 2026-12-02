@@ -1,86 +1,200 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#1e1e1e">
-  <meta name="description" content="The Bug (e) Bulb is an environmental companion for individuals studying or monitoring insects.">
-  <title>Bug (e) Bulb — Environmental Companion</title>
+  <title>Bug (e) Bulb</title>
+  <meta name="description" content="Bug (e) Bulb is an environmental companion for people studying or monitoring insects.">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Roboto+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@700&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="hero" id="top">
-    <div class="hero__light">
-      <div class="hero__meta"><span>Bug (e) Bulb</span><span>Environmental companion</span><span>2026</span></div>
-      <div class="hero__art">
-        <div class="wordmark wordmark--bug" aria-label="BUG">BUG</div>
-        <div class="emark" aria-hidden="true"><span>e</span></div>
-        <img class="hero-bulb" src="assets/hero-bulb.png" alt="White flower-like bulb with a green base">
-      </div>
+
+<header class="hero" id="top">
+  <div class="hero__light">
+    <div class="hero__meta">
+      <span>Bug (e) Bulb</span>
+      <span>Environmental companion</span>
+      <span>Built and designed by Matias Mesa</span>
+      <span>INTD-216 ECU Fall 2026</span>
     </div>
-    <div class="hero__dark">
-      <div class="wordmark wordmark--bulb" aria-label="BULB">BULB</div>
-      <nav class="cta" aria-label="Main navigation">
-        <a class="btn btn--github" href="https://github.com/matiasmesa/INTD-216-FALL26-bug-e-bulb" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.68-3.75-1.32-3.75-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.02.75 2.06V22c0 .29.2.64.77.53A11.1 11.1 0 0 0 12 .9Z"/></svg>View on GitHub</a>
-        <a class="btn btn--primary" href="#mechanism">How it works ↓</a>
-        <a class="btn btn--ghost" href="#process">How it was made ↓</a>
-      </nav>
+
+    <h1 class="sr-only">Bug (e) Bulb</h1>
+
+    <div class="wordmark wordmark--bug" aria-hidden="true">
+      <svg viewBox="0 0 700 216" fill="currentColor">
+        <path d="M0 211.81V4.07327H156.821C176.993 4.07327 192.704 8.63145 203.954 17.7478C215.398 26.6702 221.12 39.084 221.12 54.9891C221.12 65.2693 218.696 74.1917 213.847 81.7563C208.998 89.127 202.015 94.849 192.898 98.9223C183.976 102.802 173.017 105.032 160.021 105.614L165.258 103.868C178.448 104.062 189.892 106.196 199.59 110.269C209.288 114.342 216.756 120.258 221.993 128.017C227.23 135.582 229.849 144.601 229.849 155.075C229.849 166.907 226.939 177.09 221.12 185.625C215.301 193.965 206.961 200.463 196.099 205.118C185.237 209.579 172.144 211.81 156.821 211.81H0ZM55.571 169.914H148.674C153.33 169.914 157.403 169.041 160.894 167.295C164.386 165.355 167.101 162.737 169.041 159.439C170.98 156.142 171.95 152.263 171.95 147.801C171.95 142.952 170.98 138.879 169.041 135.582C167.101 132.09 164.386 129.375 160.894 127.435C157.403 125.496 153.33 124.526 148.674 124.526H55.571V169.914ZM55.571 86.7025H143.728C147.995 86.7025 151.681 85.8296 154.784 84.0839C158.082 82.3382 160.603 79.9137 162.349 76.8102C164.095 73.7068 164.967 70.0214 164.967 65.7542C164.967 59.7413 163.028 54.9891 159.148 51.4978C155.269 47.8124 149.935 45.9698 143.146 45.9698H55.571V86.7025Z"/>
+        <path d="M336.863 215.883C313.393 215.883 293.124 212.198 276.055 204.827C258.986 197.263 245.699 186.401 236.195 172.241C226.885 157.888 222.23 140.14 222.23 118.998V4.07327H277.801V119.289C277.801 130.345 280.225 140.043 285.074 148.383C290.117 156.53 297.197 162.931 306.314 167.586C315.43 172.047 326.292 174.278 338.9 174.278C351.701 174.278 362.466 172.047 371.195 167.586C380.117 163.125 386.809 156.821 391.27 148.674C395.925 140.334 398.253 130.636 398.253 119.58V4.07327H448.296V118.998C448.296 139.946 443.835 157.597 434.912 171.95C426.184 186.304 413.479 197.263 396.798 204.827C380.311 212.198 360.333 215.883 336.863 215.883Z"/>
+        <path d="M558.511 215.883C542.218 215.883 526.894 213.362 512.541 208.319C498.188 203.276 485.483 196.099 474.427 186.789C463.371 177.478 454.642 166.131 448.242 152.748C442.035 139.364 438.931 124.429 438.931 107.942C438.931 96.8856 440.289 86.6055 443.004 77.1012C445.914 67.4029 450.084 58.5775 455.515 50.6249C460.946 42.4784 467.541 35.3017 475.3 29.0948C483.252 22.8879 492.175 17.6508 502.067 13.3836C512.153 8.9224 523.112 5.62499 534.944 3.49138C546.776 1.16379 559.578 0 573.349 0C591.194 0 607.39 1.74569 621.937 5.23706C636.485 8.53448 649.19 13.3836 660.052 19.7845C670.914 25.9913 679.642 33.459 686.237 42.1874C693.026 50.7219 697.196 60.3232 698.748 70.9913H639.394C637.261 66.1421 633.284 61.487 627.465 57.0258C621.84 52.5646 614.567 48.9762 605.644 46.2607C596.722 43.5452 585.86 42.1874 573.058 42.1874C565.3 42.1874 558.026 42.8663 551.237 44.2241C544.448 45.5818 538.241 47.6185 532.616 50.334C526.991 52.8555 521.948 56.0559 517.487 59.9353C513.026 63.6206 509.244 67.8878 506.14 72.737C503.231 77.5861 500.903 83.0171 499.157 89.03C497.606 94.849 496.83 101.153 496.83 107.942C496.83 121.519 499.933 133.254 506.14 143.146C512.347 152.845 521.172 160.409 532.616 165.84C544.06 171.077 557.541 173.696 573.058 173.696C583.144 173.696 592.552 172.532 601.28 170.204C610.203 167.877 617.961 164.289 624.556 159.439C631.151 154.59 636.388 148.48 640.267 141.11C644.34 133.545 646.765 124.72 647.541 114.633L662.379 137.327H576.84V100.377H699.62V211.81H646.668V161.767L652.196 169.332C646.571 179.418 639.2 187.952 630.084 194.935C621.162 201.724 610.687 206.961 598.662 210.646C586.636 214.138 573.252 215.883 558.511 215.883Z"/>
+      </svg>
+
+      <!-- the red "e" mark overhanging the G -->
+      <svg class="emark" viewBox="0 0 234 236" aria-hidden="true">
+        <circle cx="116.98" cy="116.68" r="116.68" fill="#ff0037"/>
+        <path fill="#fff" d="M104.354 157.606C94.5389 154.894 86.5182 150.967 80.292 145.826C74.1593 140.71 69.9645 134.772 67.7076 128.01C65.5699 121.181 65.5344 114.028 67.6009 106.549C68.8666 101.969 70.6833 97.9431 73.0511 94.4721C75.5382 90.9334 78.5167 87.9833 81.9866 85.6218C85.5757 83.1926 89.5837 81.4325 94.0105 80.3416C98.4631 79.1571 103.322 78.6886 108.586 78.9359C113.876 79.0897 119.466 79.9803 125.355 81.6077C132.459 83.5708 138.63 86.1816 143.868 89.4399C149.105 92.6982 153.196 96.646 156.14 101.283C159.204 105.853 161.015 111.132 161.574 117.122C162.158 123.019 161.383 129.647 159.249 137.006L80.0249 115.114L83.3184 103.195L140.528 119.004C140.784 116.257 140.528 113.722 139.762 111.397C139.022 108.979 137.817 106.785 136.148 104.814C134.479 102.844 132.379 101.157 129.849 99.7532C127.319 98.3498 124.418 97.196 121.146 96.2919C117.781 95.362 114.593 94.8835 111.582 94.8564C108.664 94.8551 105.937 95.2585 103.399 96.0666C100.981 96.807 98.7998 97.965 96.8552 99.5406C95.0298 101.049 93.4204 102.868 92.0267 104.998C90.7266 107.154 89.6891 109.634 88.9141 112.439C87.6742 116.926 87.4983 121.204 88.3863 125.273C89.3936 129.274 91.5762 132.845 94.934 135.987C98.3177 139.035 102.907 141.359 108.703 142.961C114.031 144.433 118.699 145.019 122.707 144.717C126.74 144.323 130.066 143.028 132.684 140.834L155.119 147.033C152.742 150.904 149.346 154.091 144.931 156.594C140.517 159.097 134.941 160.524 128.203 160.876C121.558 161.253 113.609 160.164 104.354 157.606Z"/>
+        <circle cx="118.5" cy="118.2" r="90.92" fill="none" stroke="#fff" stroke-width="6"/>
+      </svg>
     </div>
-  </header>
 
-  <main>
-    <section class="s intro" id="about">
-      <div class="s__head"><span class="s__idx">01</span><span class="s__lbl">About</span></div>
-      <h2>what is this?</h2>
-      <div class="s__body"><p>The Bug (e) Bulb is an environmental companion for individuals studying or monitoring insects. By sensing temperature inside insect enclosures, it translates invisible environmental changes into light and movement through a translucent, flower-like form which encourages and monitors movement from the leaf bugs.</p></div>
-    </section>
+    <!-- bulb illustration, standing on the light/dark split -->
+    <svg class="hero-bulb" viewBox="0 0 160 381" aria-hidden="true">
+      <path d="M65.7848 151.165C38.7311 110.223 48.8004 41.8699 58.7251 6.86315C59.2775 4.91454 57.1006 3.58321 55.7742 5.11388C44.3489 18.2986 32.5192 41.7108 27.4938 53.0992C10.4988 99.4056 25.4831 132.031 35.0995 142.555C57.3923 163.683 94.7391 194.984 65.7848 151.165Z" fill="#fff" stroke="#fff"/>
+      <path d="M98.0075 151.165C125.061 110.223 114.992 41.8699 105.067 6.86315C104.515 4.91454 106.692 3.58321 108.018 5.11388C119.443 18.2986 131.273 41.7108 136.299 53.0992C153.294 99.4056 138.309 132.031 128.693 142.555C106.4 163.683 69.0532 194.984 98.0075 151.165Z" fill="#fff" stroke="#fff"/>
+      <path d="M44.9519 68.4071C50.9752 42.6677 65.35 20.9619 75.1963 9.1498C78.2466 5.49044 83.6886 5.32533 86.9057 8.83896C104.715 28.2897 114.549 55.8075 115.24 68.4071C117.913 117.172 102.342 147.449 90.8618 164.189C89.2375 166.557 86.5285 167.908 83.6568 167.908H82.4527C79.4984 167.908 76.7361 166.458 75.0119 164.059C60.351 143.661 34.8647 111.513 44.9519 68.4071Z" fill="#fff" stroke="#fff"/>
+      <defs>
+        <linearGradient id="hb-g0" x1="53.1194" y1="48.119" x2="53.6324" y2="185.762" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#d9d9d9"/></linearGradient>
+        <linearGradient id="hb-g1" x1="107.43" y1="48.119" x2="106.917" y2="185.762" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#d9d9d9"/></linearGradient>
+      </defs>
+      <path d="M51.2887 47.5595C40.9147 69.9405 30.5407 126.452 57.3911 155.548" fill="none" stroke="#d9d9d9" stroke-width="2" stroke-linecap="round"/>
+      <path d="M51.2887 47.5595C40.9147 69.9405 30.5407 126.452 57.3911 155.548" fill="none" stroke="url(#hb-g0)" stroke-width="2" stroke-linecap="round"/>
+      <path d="M109.261 47.5595C119.635 69.9405 130.009 126.452 103.159 155.548" fill="none" stroke="#d9d9d9" stroke-width="2" stroke-linecap="round"/>
+      <path d="M109.261 47.5595C119.635 69.9405 130.009 126.452 103.159 155.548" fill="none" stroke="url(#hb-g1)" stroke-width="2" stroke-linecap="round"/>
+      <path d="M8.23443 376L4.30042 287.023C4.6501 276.02 13.2175 252.676 44.6896 247.318V176.758C40.843 172.612 35.4578 161.929 44.6896 152.361H119.174C130.294 157.719 123.807 170.858 119.174 176.758V247.318C151.065 253.25 159.213 272.592 159.3 281.522L155.104 376H8.23443Z" fill="#aace63" stroke="#aace63"/>
+    </svg>
+  </div>
 
-    <section class="s audience" id="audience">
-      <div class="s__head"><span class="s__idx">02</span><span class="s__lbl">Audience</span></div>
-      <h2>who is this for?</h2>
-      <div class="s__body"><p>A researcher studying leaf bugs at a remote field station. They care for multiple insect enclosures and need to monitor temperature and humidity while observing the insects' natural nighttime behavior.</p></div>
-    </section>
+  <div class="hero__dark">
+    <div class="wordmark wordmark--bulb" aria-hidden="true">
+      <svg viewBox="0 0 618 210" fill="currentColor">
+        <path d="M0 206.846V0H69.4695C80.7399 0 90.9686 1.13652 100.155 3.40954C109.437 5.68257 117.345 9.13947 123.88 13.7802C130.415 18.421 135.435 24.293 138.939 31.3962C142.538 38.4994 144.337 46.8812 144.337 56.5416C144.243 62.7925 143.106 68.7118 140.928 74.2997C138.844 79.7928 135.719 84.623 131.552 88.7902C129.279 91.0633 126.674 93.1469 123.738 95.0411C120.897 96.9353 117.724 98.5453 114.22 99.8713V100.013C121.039 101.908 126.437 104.323 130.415 107.259C134.488 110.195 137.897 113.604 140.644 117.487C143.485 121.654 145.569 126.201 146.895 131.125C148.315 135.956 149.026 140.975 149.026 146.184C149.026 156.129 147.321 164.889 143.911 172.466C140.502 180.043 135.624 186.388 129.279 191.503C122.933 196.617 115.214 200.453 106.122 203.01C97.03 205.567 86.8013 206.846 75.4362 206.846H0ZM40.0622 115.64V174.597H75.5782C80.7873 174.597 85.428 173.934 89.5006 172.608C93.6678 171.282 97.1247 169.483 99.8713 167.21C102.902 164.653 105.175 161.575 106.69 157.976C108.3 154.377 109.105 150.351 109.105 145.9C109.105 141.259 108.49 137.092 107.259 133.398C106.122 129.705 104.275 126.579 101.718 124.022C99.1609 121.37 95.8461 119.334 91.7736 117.913C87.7011 116.493 82.8709 115.735 77.283 115.64H40.0622ZM40.0622 86.8013H69.7536C75.815 86.7066 81.1661 85.9963 85.8069 84.6704C90.4477 83.2497 94.1887 81.1661 97.03 78.4195C99.3977 76.2412 101.197 73.5893 102.428 70.4639C103.754 67.3385 104.417 63.7869 104.417 59.8091C104.417 55.6419 103.849 51.9956 102.713 48.8701C101.671 45.7447 100.061 43.1402 97.8824 41.0566C95.0411 38.1206 91.2053 35.9896 86.3751 34.6637C81.6397 33.3378 76.0518 32.6275 69.6115 32.5327H40.0622V86.8013Z"/>
+        <path d="M292.459 0L292.601 137.092C292.601 148.647 290.991 158.923 287.771 167.92C284.646 176.917 280.1 184.494 274.133 190.65C268.072 196.901 260.684 201.637 251.971 204.857C243.352 208.077 233.503 209.687 222.422 209.687C212.004 209.687 202.58 208.077 194.151 204.857C185.816 201.637 178.666 196.949 172.699 190.792C166.732 184.636 162.092 177.06 158.777 168.062C155.557 158.97 153.947 148.647 153.947 137.092L154.089 0H194.009L194.151 137.092C194.246 144.006 194.909 150.067 196.14 155.276C197.466 160.485 199.407 164.795 201.964 168.204C204.332 171.33 207.221 173.697 210.63 175.307C214.04 176.823 217.97 177.58 222.422 177.58C227.252 177.58 231.514 176.775 235.207 175.165C238.996 173.461 242.121 170.951 244.584 167.636C247.236 164.226 249.224 159.964 250.55 154.85C251.876 149.736 252.587 143.816 252.681 137.092L252.823 0H292.459Z"/>
+        <path d="M357.61 174.597H454.498V206.846H317.548V0H357.61V174.597Z"/>
+        <path d="M468.937 206.846V0H538.407C549.677 0 559.906 1.13652 569.093 3.40954C578.374 5.68257 586.283 9.13947 592.818 13.7802C599.353 18.421 604.372 24.293 607.876 31.3962C611.475 38.4994 613.275 46.8812 613.275 56.5416C613.18 62.7925 612.044 68.7118 609.865 74.2997C607.782 79.7928 604.656 84.623 600.489 88.7902C598.216 91.0633 595.612 93.1469 592.675 95.0411C589.834 96.9353 586.661 98.5453 583.157 99.8713V100.013C589.976 101.908 595.375 104.323 599.353 107.259C603.425 110.195 606.835 113.604 609.581 117.487C612.422 121.654 614.506 126.201 615.832 131.125C617.253 135.956 617.963 140.975 617.963 146.184C617.963 156.129 616.258 164.889 612.849 172.466C609.439 180.043 604.562 186.388 598.216 191.503C591.87 196.617 584.152 200.453 575.06 203.01C565.967 205.567 555.739 206.846 544.374 206.846H468.937ZM509 115.64V174.597H544.516C549.725 174.597 554.365 173.934 558.438 172.608C562.605 171.282 566.062 169.483 568.809 167.21C571.839 164.653 574.112 161.575 575.628 157.976C577.238 154.377 578.043 150.351 578.043 145.9C578.043 141.259 577.427 137.092 576.196 133.398C575.06 129.705 573.213 126.579 570.656 124.022C568.098 121.37 564.784 119.334 560.711 117.913C556.638 116.493 551.808 115.735 546.22 115.64H509ZM509 86.8013H538.691C544.752 86.7066 550.104 85.9963 554.744 84.6704C559.385 83.2497 563.126 81.1661 565.967 78.4195C568.335 76.2412 570.135 73.5893 571.366 70.4639C572.692 67.3385 573.355 63.7869 573.355 59.8091C573.355 55.6419 572.786 51.9956 571.65 48.8701C570.608 45.7447 568.998 43.1402 566.82 41.0566C563.979 38.1206 560.143 35.9896 555.313 34.6637C550.577 33.3378 544.989 32.6275 538.549 32.5327H509V86.8013Z"/>
+      </svg>
+    </div>
 
-    <section class="s mechanism" id="mechanism">
-      <div class="s__head"><span class="s__idx">03</span><span class="s__lbl">Mechanism</span></div>
-      <h2>how does it work?</h2>
-      <div class="steps">
-        <article class="step"><span class="step__n">01</span><h3>Sense</h3><p>A temperature sensor sits inside the insect enclosure and reads the environment continuously.</p></article>
-        <article class="step"><span class="step__n">02</span><h3>Spaceship Interface LEDs</h3><p>An Arduino turns each reading into a change in light, so invisible shifts become visible.</p></article>
-        <article class="step"><span class="step__n">03</span><h3>Humidity &amp; Temperature</h3><p>The flower-like bulb glows and moves, encouraging and monitoring movement from the leaf bugs.</p></article>
+    <nav class="cta" aria-label="Project links">
+      <!-- TODO: replace with your repository URL -->
+      <a class="btn btn--github" href="https://matiasmesa.github.io/INTD-216-FALL26-bug-e-bulb/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        View on GitHub
+      </a>
+      <a class="btn btn--primary" href="#mechanism">How it works ↓</a>
+      <a class="btn btn--ghost" href="#process">How it was made ↓</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="s" id="about" aria-labelledby="h-about">
+    <div class="s__head"><span class="s__idx">01</span><span class="s__lbl">About</span></div>
+    <h2 id="h-about">what is this?</h2>
+    <p class="s__body">The Bug (e) Bulb is an environmental companion for individuals studying or monitoring insects. By sensing temperature inside insect enclosures, it translates invisible environmental changes into light and movement through a translucent, flower-like form which encourages and monitors movement from the leaf bugs.</p>
+  </section>
+
+  <section class="s" id="audience" aria-labelledby="h-audience">
+    <div class="s__head"><span class="s__idx">02</span><span class="s__lbl">Audience</span></div>
+    <h2 id="h-audience">who is this for?</h2>
+    <p class="s__body">A researcher studying leaf bugs at a remote field station. They care for multiple insect enclosures and need to monitor temperature and humidity while observing the insects’ natural nighttime behavior.</p>
+  </section>
+
+  <section class="s" id="mechanism" aria-labelledby="h-mechanism">
+    <div class="s__head"><span class="s__idx">03</span><span class="s__lbl">Mechanism</span></div>
+    <h2 id="h-mechanism">how does it work?</h2>
+
+    <ol class="steps">
+      <li class="step">
+        <div class="step__n">01</div>
+        <h3>Sense</h3>
+        <p>A temperature sensor sits inside the insect enclosure and reads the environment continuously.</p>
+      </li>
+      <li class="step">
+        <div class="step__n">02</div>
+        <h3>Spaceship Interface LEDs</h3>
+        <p>An Arduino turns each reading into a change in light, so invisible shifts become visible.</p>
+      </li>
+      <li class="step">
+        <div class="step__n">03</div>
+        <h3>Humidity &amp; Temperature</h3>
+        <p>The flower-like bulb glows and moves, encouraging and monitoring movement from the leaf bugs.</p>
+      </li>
+    </ol>
+
+    <div class="figs">
+      <figure class="fig">
+        <div class="plate"><img src="images/circuit-leds.png" alt="Wiring diagram: an Arduino connected to a breadboard with three LEDs and a button" loading="lazy" decoding="async"></div>
+        <figcaption>Fig. 1 — Arduino Starter Project: Spaceship lights</figcaption>
+      </figure>
+      <figure class="fig">
+        <div class="plate"><img src="images/circuit-sensor.png" alt="Wiring diagram: an Arduino connected to a breadboard with a temperature sensor" loading="lazy" decoding="async"></div>
+        <figcaption>Fig. 2 — Arduino Starter Project: Temperature and Humidity sensor</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="s" id="process" aria-labelledby="h-process">
+    <div class="s__head"><span class="s__idx">04</span><span class="s__lbl">Process</span></div>
+    <h2 id="h-process">how it was created</h2>
+
+    <!-- bulb + servo illustration -->
+    <svg class="proc-aside" viewBox="0 0 294 599" role="img" aria-label="Illustration of the bulb: a flower-like head on a servo arm inside a green base">
+      <path d="M86.9197 149.327C49.3714 117.419 39.6854 48.3534 39.3002 11.645C39.2789 9.61541 36.8155 8.96542 35.9799 10.8177C28.7515 26.8416 24.0313 52.8896 22.4349 65.3504C19.2432 115.024 42.8498 142.32 55.0521 149.759C82.4138 163.84 127.094 183.467 86.9197 149.327Z" fill="#fff" stroke="#fff" stroke-width=".6"/>
+      <path d="M206.394 149.327C243.943 117.419 253.628 48.3537 254.014 11.6452C254.035 9.61565 256.498 8.96567 257.334 10.8179C264.562 26.8419 269.283 52.8898 270.879 65.3506C274.071 115.024 250.464 142.32 238.262 149.759C210.9 163.84 166.22 183.467 206.394 149.327Z" fill="#fff" stroke="#fff" stroke-width=".6"/>
+      <path d="M111.3 66.1361C117.319 40.1811 131.676 18.2904 141.522 6.36414C144.575 2.666 150.065 2.49725 153.238 6.09298C170.611 25.7803 178.488 53.8054 181.588 66.1361C192.653 110.16 169.808 145.292 157.255 162.834C155.576 165.18 152.866 166.547 149.981 166.547H148.825C145.858 166.547 143.084 165.083 141.363 162.666C126.702 142.081 101.212 109.639 111.3 66.1361Z" fill="#fff" stroke="#fff"/>
+      <path d="M48.3553 598.422L43 475.563C43.476 460.371 55.1387 428.137 97.9814 420.739V323.311C92.7451 317.586 85.4142 302.835 97.9814 289.624H199.376C214.513 297.022 205.683 315.165 199.376 323.311V420.739C242.79 428.93 253.881 455.637 254 467.967L248.288 598.422H48.3553Z" fill="#aace63" stroke="#aace63"/>
+      <rect x="99" y="210.003" width="99" height="40" fill="#fff"/>
+      <rect x="143.343" y="429.003" width="36" height="91" rx="18" transform="rotate(27.73 143.343 429.003)" fill="#d9d9d9"/>
+      <rect x="103" y="495.493" width="36" height="91" rx="18" transform="rotate(-23.7334 103 495.493)" fill="#fff"/>
+      <rect x="133" y="320.003" width="36" height="153" rx="18" fill="#fff"/>
+      <circle cx="150.5" cy="344.503" r="8.5" fill="#1e1e1e"/>
+      <circle cx="150.5" cy="449.503" r="8.5" fill="#1e1e1e"/>
+      <circle cx="126.5" cy="503.503" r="8.5" fill="#1e1e1e"/>
+      <circle cx="148.5" cy="556.503" r="8.5" fill="#1e1e1e"/>
+    </svg>
+
+    <div class="proc">
+      <div class="proc__col">
+        <h3 class="tag">Materials</h3>
+        <ul>
+          <li>Arduino UNO</li>
+          <li>Temperature sensor (TMP36)</li>
+          <li>RGB LEDs</li>
+          <li>Servo motor</li>
+          <li>Breadboard + jumper wires</li>
+          <li>3D printer</li>
+          <li>Translucent PLA filament</li>
+          <li>Green PLA filament</li>
+          <li>White PLA filament</li>
+        </ul>
       </div>
-      <div class="figs">
-        <figure class="fig"><div class="plate"><img src="assets/arduino-leds.png" alt="Arduino connected to LEDs on a breadboard"></div><figcaption>Fig. 1 — Arduino + LEDs</figcaption></figure>
-        <figure class="fig"><div class="plate"><img src="assets/arduino-sensor.png" alt="Arduino connected to a temperature sensor"></div><figcaption>Fig. 2 — Arduino + temperature sensor</figcaption></figure>
-      </div>
-    </section>
 
-    <section class="s process" id="process">
-      <div class="s__head"><span class="s__idx">04</span><span class="s__lbl">Process</span></div>
-      <h2>how it was created</h2>
-      <aside class="proc-aside"><img src="assets/flower-form.png" alt="Flower-like bulb form and green base with internal mechanism"></aside>
-      <div class="proc">
-        <div class="proc__col"><span class="tag">Materials</span><p>Arduino UNO<br>Temperature sensor (TMP36)<br>RGB LEDs<br>Servo motor<br>Breadboard + jumper wires<br>3D printer<br>Translucent PLA filament<br>Green PLA filament<br>White PLA filament</p></div>
-        <div class="proc__col"><span class="tag">Build</span><p>The circuit was prototyped on a breadboard with an Arduino, a temperature sensor and LEDs, then housed in a translucent, flowerpot-like form.</p></div>
-        <div class="sw">
-          <div class="software"><span class="tag">Software</span><p>Fusion 360<br>Sketches and 3D model of the flower-like form.</p></div>
-          <div class="sw__figs">
-            <figure class="fig"><div class="render render--base"><img src="assets/fusion-base.png" alt="Fusion 360 base model"></div><figcaption>Fig. 3 — Fusion 360 base model</figcaption></figure>
-            <figure class="fig"><div class="render render--cross"><img src="assets/fusion-cross.png" alt="Fusion 360 cross-section"></div><figcaption>Fig. 4 — Fusion 360 cross-section</figcaption></figure>
-          </div>
+      <div class="proc__col">
+        <h3 class="tag">Build</h3>
+        <p>The circuit was prototyped on a breadboard with an Arduino, a temperature sensor and LEDs, then housed in a translucent, flowerpot-like form.</p>
+      </div>
+
+      <div class="sw">
+        <h3 class="tag">Software</h3>
+        <p>Fusion 360<br>Sketches and 3D model of the flower-like form.</p>
+
+        <div class="sw__figs">
+          <figure class="fig">
+            <div class="crop crop--base"><img src="images/fusion-base-model.png" alt="Fusion 360 render of the round base with four mounting tabs" loading="lazy" decoding="async"></div>
+            <figcaption>Fig. 3 — Fusion 360 base model</figcaption>
+          </figure>
+          <figure class="fig">
+            <div class="crop crop--cross"><img src="images/fusion-cross-section.png" alt="Fusion 360 cross-section of the bulb showing the servo arm inside the base" loading="lazy" decoding="async"></div>
+            <figcaption>Fig. 4 — Fusion 360 cross-section</figcaption>
+          </figure>
         </div>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <footer class="foot">
-    <div class="foot__name">Bug (e) Bulb</div>
-    <p class="foot__desc">Environmental companion for insect enclosures</p>
-    <a class="foot__top" href="#top">Back to top ↑</a>
-    <span class="foot__year">2026</span>
-  </footer>
+</main>
+
+<footer class="foot">
+  <span class="foot__name">Bug (e) Bulb</span>
+  <span class="foot__name">Environmental companion for insect enclosures</span>
+  <span class="foot__desc">Hand coded in HTML and CSS</span>
+  <span class="foot__desc">Source on GitHub</span>
+  <a class="foot__top" href="#top">Back to top ↑</a>
+  <span class="foot__year">2026</span>
+</footer>
+
 </body>
 </html>
